@@ -822,8 +822,8 @@
                         <tbody>
                             <tr style="border-bottom: 1px solid transparent">
                                 <td style="padding:5px 0px; color: var(--white);">{{ ucfirst(translate('email address'))}} :</td>
-                                <td class="email-address-label" style="padding:0px 0px;"><a style="color: var(--white);" href="mailto:contact@sergiomarcano.globalvisionprojects.online"><strong>contact@sergiomarcano.globalvisionprojects.online</strong></a></td>
-                                <td class="email-address" style="padding:0px 0px;"><a style="color: var(--white);" href="mailto:contact@sergiomarcano.globalvisionprojects.online"><strong>contact@sergiomarcano....</strong></a></td>
+                                <td class="email-address-label" style="padding:0px 0px;"><a style="color: var(--white);" href="mailto:contact@sergiomarcano.com"><strong>contact@sergiomarcano.com</strong></a></td>
+                                <td class="email-address" style="padding:0px 0px;"><a style="color: var(--white);" href="mailto:contact@sergiomarcano.com"><strong>contact@sergiomarcano....</strong></a></td>
                             </tr>
                         </tbody>
                     </table>
