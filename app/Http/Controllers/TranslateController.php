@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Helpers\Translations;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Session;
 class TranslateController extends Controller
@@ -14,12 +15,12 @@ class TranslateController extends Controller
     * @return <void>
     **/
     public function changeLanguage($request){
-        $language = $request;
-        $stringSuportLanguage = str_replace(["[", "]", "'"], "", env('SUPPORT_LANGUAGE'));
-        $suportLanguage = explode(", ", $stringSuportLanguage);
-        if($language != null && (in_array($language,$suportLanguage))){
+        $language = Translations::normalizeLocale($request);
+
+        if (in_array($language, Translations::supportedLocales(), true)) {
             Session::put('locale', $language);
         }
+
         return redirect()->back();
     }
 }

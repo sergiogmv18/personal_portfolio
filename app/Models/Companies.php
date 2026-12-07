@@ -16,7 +16,7 @@ class Companies extends Model
             ],
             [
                 'name' => 'Cielo De Cebreros', 
-                'icon' => asset("img/companies_logo/logo_cielo_de_cebreros.png"),
+                'icon' => asset("img/companies_logo/logo_cielo_de_cebreros.webp"),
             ],
             [
                 'name' => 'Inspix Works', 
@@ -24,7 +24,7 @@ class Companies extends Model
             ],
             [
                 'name' => 'NIB Curitiba', 
-                'icon' => asset("img/companies_logo/nib.jpeg"),
+                'icon' => asset("img/companies_logo/nib.webp"),
             ],
             [
                 'name' => 'On Wheels Auto Sales', 
@@ -107,7 +107,7 @@ class Companies extends Model
             [
                 "name"=>"On Wheels Auto Sales LLC",
                 "urlProject" => "https://www.onwheelsautosales.com/",
-                "img" => asset("img/projects/onwheels.png"),
+                "img" => asset("img/projects/onwheels-640.webp"),
                 "description"=>'
                     <p class="icon-text">
                         <i class="fa-solid fa-minus" style="color: var(--green);"></i>  <strong>'. ucfirst(translate('Full Website Development for On Wheels Auto Sales – Car Dealership Platform')).' </strong>
@@ -132,7 +132,7 @@ class Companies extends Model
             [
                 "name"=>"Inspix Works",
                 "urlProject" => "https://inspixworks.com",
-                "img" => asset("img/projects/inspixWorks.png"),
+                "img" => asset("img/projects/inspixWorks-640.webp"),
                 "description"=>'
                     <p class="icon-text">
                         <i class="fa-solid fa-minus" style="color: var(--green);"></i> '.ucfirst(translate('I designed and developed the InspixWorks website with a strategic focus on conversion and digital positioning. The platform was built from scratch using Laravel (PHP) and a SQL database, combining a modern design with a solid and scalable architecture that reflects the agency’s core values: innovation, technology, and results.')).'
@@ -183,7 +183,7 @@ class Companies extends Model
              [
                 "name"=>"Inspix Travel",
                 "urlProject" => "https://inspixworks.com/project-inspix-travelers",
-                "img" => asset("img/projects/inspixTravels.png"),
+                "img" => asset("img/projects/inspixTravels-640.webp"),
                 "description"=>'
                     <p class="icon-text">
                         <i class="fa-solid fa-minus" style="color: var(--green);"></i> '.ucfirst(translate('we developed an all-in-one solution that centralizes and automates all accommodation procedures in a single control panel. With a clear interface accessible from any device, InspixTravelers streamlines everything from the official traveler registry to invoicing and availability management, allowing the team to focus on the guest rather than the paperwork.')).'

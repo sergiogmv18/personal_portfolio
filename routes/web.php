@@ -12,6 +12,8 @@ Route::get('/change-language/{locale}', [TranslateController::class, 'changeLang
 // GAME AND APPS
 Route::get('/puzzle-game-privacy-policy', [GamesAndAppsController::class, 'viewToPuzzleGamePrivacyPolicy'])->name('viewToPuzzleGamePrivacyPolicy');
 Route::get('/qr-master-privacy-policy', [GamesAndAppsController::class, 'viewToQrMasterPrivacyPolicy'])->name('viewToQrMasterPrivacyPolicy');
+Route::get('/biblia-caderno-privacy-policy', [GamesAndAppsController::class, 'viewToBibliaAndCadernoPrivacyPolicy'])->name('viewToBibliaAndCadernoPrivacyPolicy');
+
 
 
 

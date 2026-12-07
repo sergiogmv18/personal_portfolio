@@ -37,4 +37,12 @@ class GamesAndAppsController extends Controller
     {
         return view('games_apps.politica_privacidad_qr_master');
     }
+
+
+     public function viewToBibliaAndCadernoPrivacyPolicy()
+    {
+        return view('games_apps.politic_privacy_biblia_caderno');
+    }
+
+    
 }
