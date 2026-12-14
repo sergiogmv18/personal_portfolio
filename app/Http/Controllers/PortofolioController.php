@@ -29,6 +29,16 @@ class PortofolioController extends Controller
         return view('main', $data);
     }
 
+
+    public function curriculumEditable()
+    {
+        return view('curriculum_editable');
+    }
+
+
+
+    
+
     /**
      * Process contact form submission: validate input and send notification email.
      *
